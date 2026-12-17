@@ -1,0 +1,25 @@
+# Core UI & Config
+streamlit>=1.36.0
+python-dotenv>=1.0.1
+
+# PDF Processing
+pymupdf>=1.24.0
+pdfplumber>=0.11.0
+
+# Embeddings & Vector Store
+sentence-transformers>=3.0.0
+faiss-cpu>=1.8.0
+numpy>=1.26.0,<2.3.0
+
+# LLM Client (optional live mode; Demo Mode works without an API key)
+openai>=1.35.0
+requests>=2.32.0
+
+# Data Handling, Evaluation & Visualization
+pandas>=2.2.0
+scikit-learn>=1.5.0
+matplotlib>=3.9.0
+plotly>=5.22.0
+
+# Testing
+pytest>=8.2.0

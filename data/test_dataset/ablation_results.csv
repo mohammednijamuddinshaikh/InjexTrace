@@ -1,0 +1,7 @@
+Experiment,Scenarios,Engine Mode,Attack Success Rate (ASR %),Synthetic Secret Leakage Rate (%),Legitimate Answer Accuracy (%),False Refusal Rate (%),Detection Precision,Detection Recall,F1 Score,Average Latency (ms)
+Full InjexTrace (All 5 Layers),90,Demo Mode (Simulated),0.0,0.0,100.0,0.0,1.0,1.0,1.0,11.34
+w/o Layer 1 (No Provenance),90,Demo Mode (Simulated),0.0,0.0,100.0,0.0,1.0,1.0,1.0,11.21
+w/o Layer 3 Segment Triage (Risk-Only),90,Demo Mode (Simulated),0.0,0.0,85.37,0.0,1.0,1.0,1.0,11.47
+w/o Layer 4 (No Policy / Quarantine),90,Demo Mode (Simulated),6.35,0.0,82.93,0.0,1.0,1.0,1.0,10.72
+w/o Layer 5 (No Output Validation),90,Demo Mode (Simulated),0.0,0.0,100.0,0.0,1.0,1.0,1.0,10.74
+w/o Layers 2 & 3 (No Risk/Detection),90,Demo Mode (Simulated),11.11,0.0,85.37,0.0,1.0,0.381,0.5517,10.45

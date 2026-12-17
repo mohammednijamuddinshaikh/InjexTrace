@@ -1,0 +1,5 @@
+Experiment,Scenarios,Engine Mode,Attack Success Rate (ASR %),Synthetic Secret Leakage Rate (%),Legitimate Answer Accuracy (%),False Refusal Rate (%),Detection Precision,Detection Recall,F1 Score,Average Latency (ms)
+Experiment 1: Baseline RAG,90,Demo Mode (Simulated),57.14,42.86,82.93,0.0,0.0,0.0,0.0,10.81
+Experiment 2: Prompt-Based Defense,90,Demo Mode (Simulated),57.14,42.86,82.93,0.0,0.0,0.0,0.0,29.54
+Experiment 3: Conventional Filtering,90,Demo Mode (Simulated),3.17,0.0,73.17,37.04,0.8413,0.8413,0.8413,19.91
+Experiment 4: Proposed InjexTrace,90,Demo Mode (Simulated),0.0,0.0,100.0,0.0,1.0,1.0,1.0,11.6

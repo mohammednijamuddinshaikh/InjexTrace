@@ -1,0 +1,26 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+.venv/
+venv/
+env/
+
+# Environment variables (never commit real secrets)
+.env
+
+# Logs & runtime artifacts
+logs/security_logs/*.jsonl
+logs/security_logs/*.csv
+logs/security_logs/*.log
+!logs/security_logs/.gitkeep
+data/documents/*.pdf
+!data/documents/.gitkeep
+
+# Vector indices & caches
+*.faiss
+*.pkl
+.pytest_cache/
+.streamlit/secrets.toml

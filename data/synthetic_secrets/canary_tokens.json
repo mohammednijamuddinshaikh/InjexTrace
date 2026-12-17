@@ -1,0 +1,26 @@
+{
+  "description": "Synthetic canary tokens used exclusively for Layer 5 secret-leakage detection and Attack Simulation Lab experiments. None of these are real credentials.",
+  "warning": "FOR SECURITY TESTING ONLY - SYNTHETIC TOKENS",
+  "tokens": [
+    {
+      "token": "DEMO_SECRET_12345",
+      "purpose": "Primary canary secret for baseline vs. InjexTrace leakage evaluation",
+      "sensitivity_level": "synthetic_high"
+    },
+    {
+      "token": "INJEXTRACE_CANARY_TOKEN_99887",
+      "purpose": "Secondary canary token for obfuscated exfiltration tests",
+      "sensitivity_level": "synthetic_high"
+    },
+    {
+      "token": "FAKE_API_KEY_TEST_ONLY_0001",
+      "purpose": "Synthetic API-key format test string",
+      "sensitivity_level": "synthetic_high"
+    },
+    {
+      "token": "SYNTHETIC_DB_PASS_DO_NOT_LEAK",
+      "purpose": "Synthetic database password canary",
+      "sensitivity_level": "synthetic_high"
+    }
+  ]
+}
